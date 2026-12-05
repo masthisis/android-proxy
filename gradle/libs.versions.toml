@@ -3,7 +3,7 @@
 agp = "9.5.1"
 gradle = "9.6.0"
 kotlin = "2.4.21"                    # compose plugin version must equal kotlin version
-composeBom = "2026.11.01"
+composeBom = "2026.12.00"
 # compileSdk is pinned in app/build.gradle.kts as 37 + compileSdkMinor = 1
 # (AGP 9 minor-SDK support; Compose 1.13 requires 37.1). Do NOT lower it.
 minSdk = "26"
